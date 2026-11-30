@@ -3,28 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monokko | XR Worldbuilding with Object Characters</title>
-    <meta name="description" content="Monokko: 身の回りの物に宿るキャラクターと世界をつくる XR プロジェクト / an XR project for worldbuilding with characters that live in everyday objects.">
+    <title>Monokko | 物に宿るキャラクターと世界をつくる XR プロジェクト</title>
+    <meta name="description" content="Monokko は、身の回りの物に宿るキャラクター「モノッコ」と世界をつくる XR プロジェクトです。">
+    <link rel="alternate" hreflang="ja" href="https://www.monokko.com/">
+    <link rel="alternate" hreflang="en" href="https://www.monokko.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://www.monokko.com/">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <script src="lang.js"></script>
 </head>
 <body>
     <div class="container">
         <header>
-            <!-- 将来的にナビゲーションなどを追加できるヘッダー領域 -->
+            <nav class="lang-switch" aria-label="Language">
+                <span aria-current="true">日本語</span> | <a href="en/" lang="en" data-lang="en">English</a>
+            </nav>
         </header>
 
         <main>
             <section class="hero">
-                <img src="title.png" alt="Monokko Title" class="hero-image">
+                <img src="title.png" alt="Monokko" class="hero-image">
                 <p class="subtitle">「ユーザとモノのネットワーク体験を創作するためのARシステム」</p>
-                <p class="subtitle-en" lang="en">XR Worldbuilding with Object Characters</p>
                 <ul class="links">
-                    <li><a href="https://wiki.monokko.com/index.php?title=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8">MononoWiki（日本語）</a></li>
-                    <li><a href="https://wiki.monokko.com/index.php?title=Main_Page" lang="en">MononoWiki (English)</a></li>
-                    <li><a href="https://doi.org/10.1145/3829342.3838218" target="_blank" rel="noopener" lang="en">Paper (ACM Digital Library)</a></li>
+                    <li><a href="https://wiki.monokko.com/index.php?title=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8">MononoWiki</a></li>
+                    <li><a href="https://doi.org/10.1145/3829342.3838218" target="_blank" rel="noopener">論文（ACM Digital Library）</a></li>
                 </ul>
             </section>
 
@@ -33,18 +37,15 @@
                 <ul class="news-list">
                     <li>
                         <time datetime="2026-11-30">2026.11.30</time>
-                        <a href="https://doi.org/10.1145/3829342.3838218" target="_blank" rel="noopener">SIGGRAPH Asia 2026 XR（クアラルンプール）にて「Monokko: XR Worldbuilding with Object Characters」を発表！
-                            <span class="en" lang="en">Presented at SIGGRAPH Asia 2026 XR in Kuala Lumpur. The paper is available in the ACM Digital Library.</span></a>
+                        <a href="https://doi.org/10.1145/3829342.3838218" target="_blank" rel="noopener">SIGGRAPH Asia 2026 XR（クアラルンプール）にて「Monokko: XR Worldbuilding with Object Characters」を発表！</a>
                     </li>
                     <li>
                         <time datetime="2025">2025年度</time>
-                        <a href="https://adaa.jp/ja/winners/winners2025.html" target="_blank" rel="noopener">2025 アジアデジタルアート大賞展 FUKUOKA 学生カテゴリー エンターテインメント（産業応用）部門にて入賞！
-                            <span class="en" lang="en">Finalists' Award, Student Category (Entertainment), 2025 Asia Digital Art Award FUKUOKA.</span></a>
+                        <a href="https://adaa.jp/ja/winners/winners2025.html" target="_blank" rel="noopener">2025 アジアデジタルアート大賞展 FUKUOKA 学生カテゴリー エンターテインメント（産業応用）部門にて入賞！</a>
                     </li>
                     <li>
                         <time datetime="2025-07-19">2025.07.19</time>
-                        <a href="https://www.ipa.go.jp/jinzai/mitou/koubo/topics/expo2025-information.html" target="_blank" rel="noopener">IPAによるデジタル学園祭2025@万博にてMonokkoを展示！
-                            <span class="en" lang="en">Exhibited at IPA's Digital School Festival 2025 at Expo 2025.</span></a>
+                        <a href="https://www.ipa.go.jp/jinzai/mitou/koubo/topics/expo2025-information.html" target="_blank" rel="noopener">IPAによるデジタル学園祭2025@万博にてMonokkoを展示！</a>
                     </li>
                 </ul>
             </section>
