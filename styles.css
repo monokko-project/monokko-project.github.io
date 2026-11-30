@@ -43,37 +43,46 @@ footer {
     padding: 15px 40px;
 }
 
+header {
+    padding-top: 14px;
+    padding-bottom: 0;
+}
+
 /* Hero Section */
 .hero {
     text-align: center;
-    padding: 40px 0;
+    padding: 12px 0 32px;
 }
 
 .hero-image {
-    max-width: 100%;
+    width: 100%;
+    max-width: 420px;
     height: auto;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
 }
 
 .subtitle {
-    font-size: 18px;
+    font-size: 16px;
     color: #555;
 }
 
 .lang-switch {
     text-align: right;
-    font-size: 14px;
-    color: #888;
+    font-size: 13px;
+    color: #bbb;
 }
 
 .lang-switch a {
-    color: #007bff;
+    color: #999;
     text-decoration: none;
 }
 
 .lang-switch [aria-current] {
-    color: #333;
-    font-weight: 700;
+    color: #555;
+}
+
+.lang-switch a:hover {
+    color: #6577c9;
 }
 
 .links {
@@ -81,24 +90,22 @@ footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px 14px;
-    margin-top: 24px;
+    gap: 6px 28px;
+    margin-top: 18px;
 }
 
 .links a {
-    display: inline-block;
-    padding: 8px 16px;
-    border: 1px solid #ddd;
-    border-radius: 999px;
-    color: #333;
+    color: #6577c9;
     font-size: 14px;
     text-decoration: none;
-    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.links a::after {
+    content: " \2192";
 }
 
 .links a:hover {
-    color: #007bff;
-    border-color: #007bff;
+    text-decoration: underline;
 }
 
 /* News Section */
@@ -143,7 +150,7 @@ footer {
 }
 
 .news-list a:hover {
-    color: #007bff; /* Modern blue for hover */
+    color: #6577c9; /* logo colour */
 }
 
 /* Responsive Design */
@@ -153,11 +160,15 @@ footer {
     }
 
     .hero {
-        padding: 20px 0;
+        padding: 8px 0 24px;
+    }
+
+    .hero-image {
+        max-width: 300px;
     }
 
     .subtitle {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     .section-title {
