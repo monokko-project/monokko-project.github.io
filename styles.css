@@ -48,6 +48,21 @@ header {
     padding-bottom: 0;
 }
 
+.footer-links {
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.footer-links a {
+    color: #999;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #6577c9;
+    text-decoration: underline;
+}
+
 /* Hero Section */
 .hero {
     text-align: center;
@@ -85,30 +100,8 @@ header {
     color: #6577c9;
 }
 
-.cta {
-    margin-top: 22px;
-}
-
-.button {
-    display: inline-block;
-    padding: 9px 28px;
-    border: 1px solid #6577c9;
-    border-radius: 999px;
-    color: #6577c9;
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: background-color 0.15s, color 0.15s;
-}
-
-.button:hover,
-.button:focus-visible {
-    background-color: #6577c9;
-    color: #fff;
-}
-
 .links {
-    margin-top: 14px;
+    margin-top: 18px;
 }
 
 .links a {
