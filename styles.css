@@ -85,23 +85,36 @@ header {
     color: #6577c9;
 }
 
+.cta {
+    margin-top: 22px;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 28px;
+    border: 1px solid #6577c9;
+    border-radius: 999px;
+    color: #6577c9;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: #6577c9;
+    color: #fff;
+}
+
 .links {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px 28px;
-    margin-top: 18px;
+    margin-top: 14px;
 }
 
 .links a {
     color: #6577c9;
     font-size: 14px;
     text-decoration: none;
-}
-
-.links a::after {
-    content: " \2192";
 }
 
 .links a:hover {
