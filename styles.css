@@ -109,6 +109,19 @@ header {
 }
 
 /* News Section */
+.video {
+    margin: 0 0 48px;
+}
+
+.video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    background: #000;
+}
+
 .news {
     padding: 30px 0;
     border-top: 1px solid #eee;
